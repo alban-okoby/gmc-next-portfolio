@@ -8,6 +8,7 @@ npm i && run dev
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 ### Project STructure
+```
 my-portfolio/
 ├── app/
 │   ├── layout.tsx
@@ -35,3 +36,4 @@ my-portfolio/
 ├── styles/
 │   └── globals.css
 └── package.json
+````
