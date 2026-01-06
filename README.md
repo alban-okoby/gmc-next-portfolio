@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/7d798c58-9a96-4609-a81f-2a2970258324
+
 ## Getting Started
 
 First, run the development server:
@@ -10,6 +14,7 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ### Project STructure
 ```
 my-portfolio/
+├── lib/
 ├── app/
 │   ├── layout.tsx
 │   ├── page.tsx
@@ -27,7 +32,6 @@ my-portfolio/
 │   ├── ProjectCard.tsx
 │   ├── SkillCard.tsx
 │   └── ContactForm.tsx
-├── lib/
 │   └── data.ts
 ├── public/
 │   ├── profile.jpg
